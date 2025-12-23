@@ -1,0 +1,8 @@
+POST http://localhost:8080/events
+
+{
+    "title": "This is an event with description",
+    "description": "This is an event's description",
+    "start_time": "2025-12-23T13:00:00Z",
+    "end_time": "2025-12-23T14:00:00Z"
+}
